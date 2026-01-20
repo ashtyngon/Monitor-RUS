@@ -3,6 +3,13 @@ require('dotenv').config();
 const { Client } = require('@notionhq/client');
 const Parser = require('rss-parser');
 
+// Validate environment variables
+if (!process.env.NOTION_API_KEY || !process.env.NOTION_DATABASE_ID) {
+  console.error('Error: Missing required environment variables');
+  console.error('Please set NOTION_API_KEY and NOTION_DATABASE_ID in your .env file');
+  process.exit(1);
+}
+
 const notion = new Client({ auth: process.env.NOTION_API_KEY });
 const parser = new Parser();
 const databaseId = process.env.NOTION_DATABASE_ID;

@@ -1,10 +1,30 @@
 {
   "name": "monitor-rus",
   "version": "1.0.0",
-  "description": "A simple script to monitor Russian news RSS feeds and push to Notion",
+  "description": "A Node.js application that monitors Russian independent news sources via RSS feeds and automatically pushes new articles to a Notion database",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "fetch": "node index.js",
+    "cleanup": "node cleanup.js"
+  },
+  "keywords": [
+    "notion",
+    "rss",
+    "news",
+    "monitoring",
+    "automation",
+    "russia"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ashtyngon/Monitor-RUS"
   },
   "dependencies": {
     "@notionhq/client": "^2.2.6",
